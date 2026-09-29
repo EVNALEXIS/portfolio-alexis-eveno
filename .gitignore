@@ -1,0 +1,23 @@
+# Dependencies & build
+node_modules
+dist
+
+# Logs
+*.log
+
+# Env & local overrides (Vercel `vercel env pull` writes .env*.local)
+.env
+.env*.local
+*.local
+
+# Vercel CLI
+.vercel
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+
+# Personal notes
+TODO
