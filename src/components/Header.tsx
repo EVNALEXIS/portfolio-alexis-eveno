@@ -14,7 +14,7 @@ export function Header() {
       <div className="mx-auto flex h-16 max-w-5xl items-center justify-between gap-4 px-6">
         <a href="#hero" className="flex items-center gap-3">
           <Avatar className="size-9">
-            <AvatarImage src="/photo.jpg" alt="" />
+            <AvatarImage src="/photo.jpg" alt="" className="object-top" />
             <AvatarFallback className="text-xs font-semibold">AE</AvatarFallback>
           </Avatar>
           <span className="font-heading text-lg font-bold tracking-tight">

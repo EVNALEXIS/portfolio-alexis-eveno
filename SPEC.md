@@ -21,7 +21,7 @@
 - **Vite + React 19 + TypeScript** (template existant).
 - **Tailwind + shadcn/ui** (shadcn impose Tailwind).
 - **Animations** : simples, transitions CSS/Tailwind + `tw-animate-css`. Pas de Motion sauf besoin précis. Respect de `prefers-reduced-motion`.
-- **Thème** : suit le système (`prefers-color-scheme`), sans bouton de bascule.
+- **Thème** : suit le système par défaut + bouton de bascule clair/sombre (choix mémorisé en `localStorage`).
 
 ## Déploiement / CI
 - **Vercel** connecté au repo GitHub : déploiement auto sur `main`, preview par PR.
