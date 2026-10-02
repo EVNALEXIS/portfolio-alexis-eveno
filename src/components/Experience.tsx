@@ -25,6 +25,9 @@ export function Experience() {
                 <span className="font-heading text-lg font-semibold">
                   {exp.company}
                 </span>
+                {exp.contract && (
+                  <span className="text-sm font-medium">{exp.contract}</span>
+                )}
                 {exp.client && (
                   <span className="text-sm text-muted-foreground">
                     {exp.client}

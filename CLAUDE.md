@@ -17,8 +17,8 @@ src/
   components/
     ui/                # shadcn-generated primitives (button, badge, card, avatar)
     SectionHeader.tsx  # label + h2, used by every section
-    Header.tsx           # sticky nav: logo, section links (sm+), ThemeToggle, CTA
-    Hero.tsx About.tsx Experience.tsx Projects.tsx Contact.tsx
+    Header.tsx           # sticky nav: logo, section links (md+), CTA, ThemeToggle
+    Hero.tsx About.tsx HowIWork.tsx Experience.tsx Projects.tsx Contact.tsx
     ThemeToggle.tsx
   data/                # typed content arrays — edit content here, not in JSX
     experience.ts projects.ts

@@ -11,7 +11,7 @@ export const projects: Project[] = [
   {
     title: "This portfolio",
     description:
-      "Fast, accessible single-page site built with a modern React stack and deployed with CI/CD.",
+      "Planned and built solo: requirements, stack choice, development and CI/CD deployment.",
     stack: ["React", "TypeScript", "Tailwind", "shadcn/ui", "Vite"],
     repo: "https://github.com/EVNALEXIS/portfolio-alexis-eveno",
   },

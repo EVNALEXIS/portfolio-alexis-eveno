@@ -3,9 +3,9 @@ import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
 
 const facts = [
-  { icon: MapPin, text: "Lyon, France · Remote" },
-  { icon: Globe, text: "Professional English" },
-  { icon: Code, text: "React · Python · FastAPI" },
+  { icon: MapPin, text: "Based in France (CET) · Open to relocation" },
+  { icon: Globe, text: "Remote worldwide · Professional English" },
+  { icon: Code, text: "Project lead · React · Python" },
 ];
 
 export function Hero() {
@@ -32,13 +32,13 @@ export function Hero() {
             Alexis <span className="text-highlight">Eveno</span>
           </h1>
           <p className="font-heading text-2xl font-medium sm:text-3xl">
-            Full-stack developer
+            Tech project lead &amp; full-stack developer
           </p>
         </div>
 
         <p className="max-w-xl text-lg leading-relaxed text-muted-foreground">
-          I build websites and guide businesses from the first idea to launch:
-          technical choices, planning and delivery.
+          I help businesses decide what to build, plan it, and build it myself,
+          from first analysis to launch.
         </p>
 
         <ul className="flex flex-col gap-2 text-sm text-muted-foreground sm:flex-row sm:flex-wrap sm:gap-6">
@@ -57,8 +57,8 @@ export function Hero() {
             </a>
           </Button>
           <Button asChild variant="outline" className="h-12 rounded-full px-6">
-            <a href="#experience">
-              See my experience <ArrowDown />
+            <a href="#how-i-work">
+              See how I work <ArrowDown />
             </a>
           </Button>
         </div>

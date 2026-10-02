@@ -38,10 +38,10 @@ export function Contact() {
           <h3 className="text-3xl leading-tight font-semibold sm:text-4xl">
             Have a project in mind?
             <br />
-            Let's build it together.
+            Let's start with your context.
           </h3>
           <p className="text-lg text-muted-foreground">
-            Send me an email, I usually reply within 48 hours.
+            Tell me what you want to build. I usually reply within 48 hours.
           </p>
           <div className="flex flex-wrap items-center gap-3">
             <a

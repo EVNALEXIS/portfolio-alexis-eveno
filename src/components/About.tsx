@@ -3,21 +3,28 @@ import { SectionHeader } from "@/components/SectionHeader";
 
 const skillGroups = [
   {
-    title: "Tech",
+    title: "Project leadership",
     variant: "secondary",
-    items: ["React", "TypeScript", "Python", "FastAPI", "PostgreSQL", "Docker"],
+    items: [
+      "Context & market analysis",
+      "Requirements gathering",
+      "Planning & prioritization",
+      "Risk management",
+      "Technical decisions",
+      "Client communication",
+    ],
   },
   {
-    title: "How I work",
+    title: "Build",
     variant: "outline",
     items: [
-      "Requirements gathering",
-      "Risk management",
-      "Process automation",
-      "Planning & prioritization",
-      "Communication",
-      "Problem-solving & decision-making",
-      "Adaptability",
+      "React",
+      "TypeScript",
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "Docker",
+      "CI/CD",
     ],
   },
 ] as const;
@@ -34,15 +41,15 @@ export function About() {
       <div className="grid items-start gap-10 md:grid-cols-[3fr_2fr] md:gap-16">
         <div className="flex flex-col gap-5 text-lg leading-relaxed text-muted-foreground">
           <p>
-            I'm a full-stack developer: I design and automate applications,
-            from development to production. I take on freelance projects from
-            design to delivery, and I'm open to international opportunities,
-            with professional-level English.
+            I start before the code: I study your context and market, plan the
+            project, then build it myself. The plan stays realistic and nothing
+            gets lost in a handover.
           </p>
           <p>
-            I work directly with my clients, from the first conversation about
-            their needs to going live, and they end up with a working,
-            documented application that's easy to evolve.
+            As an apprentice at CGI since 2023, I've led an internal web
+            application for a major French energy company, from requirements to
+            deployment. I take on freelance projects the same way and I'm open
+            to international roles, remote or by relocating.
           </p>
         </div>
 

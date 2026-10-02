@@ -4,6 +4,7 @@ import { ThemeToggle } from "@/components/ThemeToggle";
 
 const links = [
   { label: "About", href: "#about" },
+  { label: "How I work", href: "#how-i-work" },
   { label: "Experience", href: "#experience" },
   { label: "Projects", href: "#projects" },
 ];
@@ -23,8 +24,8 @@ export function Header() {
         </a>
 
         <nav aria-label="Sections" className="flex items-center gap-2 sm:gap-6">
-          {/* ponytail: links hidden on mobile, add a menu if the page grows past a few sections */}
-          <ul className="hidden items-center gap-6 sm:flex">
+          {/* ponytail: links hidden below md, add a menu if the page grows past a few sections */}
+          <ul className="hidden items-center gap-6 md:flex">
             {links.map(({ label, href }) => (
               <li key={href}>
                 <a
