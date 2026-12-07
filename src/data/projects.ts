@@ -20,7 +20,7 @@ export const projects: Project[] = [
   {
     title: "Photographer website",
     description:
-      "Website for photographers: portfolio galleries and an online shop to sell prints.",
+      "A portfolio and online shop for photographers, who sell their photos as downloads and run the site themselves from an admin area.",
     stack: ["Next.js", "Stripe", "Cloudflare R2"],
     url: "https://lesevasionsdeve.fr",
     urlLabel: "See an example",
