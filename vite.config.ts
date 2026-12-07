@@ -9,4 +9,13 @@ export default defineConfig({
   resolve: {
     alias: { '@': path.resolve(__dirname, './src') },
   },
+  // One HTML file per page: served as-is by Vercel, no client router needed
+  build: {
+    rollupOptions: {
+      input: {
+        main: path.resolve(__dirname, 'index.html'),
+        photographer: path.resolve(__dirname, 'projects/photographer-website/index.html'),
+      },
+    },
+  },
 })

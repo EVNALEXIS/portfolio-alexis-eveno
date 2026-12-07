@@ -3,17 +3,17 @@ import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "@/components/ThemeToggle";
 
 const links = [
-  { label: "About", href: "#about" },
-  { label: "How I work", href: "#how-i-work" },
-  { label: "Experience", href: "#experience" },
-  { label: "Projects", href: "#projects" },
+  { label: "About", href: "/#about" },
+  { label: "How I work", href: "/#how-i-work" },
+  { label: "Experience", href: "/#experience" },
+  { label: "Projects", href: "/#projects" },
 ];
 
 export function Header() {
   return (
     <header className="sticky top-0 z-50 border-b bg-background/85 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-5xl items-center justify-between gap-4 px-6">
-        <a href="#hero" className="flex items-center gap-3">
+        <a href="/#hero" className="flex items-center gap-3">
           <Avatar className="size-9">
             <AvatarImage src="/photo.jpg" alt="" className="object-top" />
             <AvatarFallback className="text-xs font-semibold">AE</AvatarFallback>
@@ -38,7 +38,7 @@ export function Header() {
             ))}
           </ul>
           <Button asChild className="h-11 rounded-full px-5">
-            <a href="#contact">Get in touch</a>
+            <a href="/#contact">Get in touch</a>
           </Button>
           <ThemeToggle />
         </nav>

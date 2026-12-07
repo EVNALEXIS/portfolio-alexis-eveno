@@ -1,4 +1,4 @@
-import { ArrowUpRight, ExternalLink } from "lucide-react";
+import { ArrowRight, ArrowUpRight, ExternalLink } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -22,12 +22,19 @@ function ProjectCard({ project }: { project: Project }) {
         </ul>
       </div>
 
-      {(project.url || project.repo) && (
+      {(project.url || project.repo || project.page) && (
         <div className="flex flex-col gap-3 sm:flex-row md:flex-col">
           {project.url && (
             <Button asChild className="h-12 rounded-full px-6">
               <a href={project.url} target="_blank" rel="noreferrer">
-                <ExternalLink /> Visit
+                <ExternalLink /> {project.urlLabel ?? "Visit"}
+              </a>
+            </Button>
+          )}
+          {project.page && (
+            <Button asChild variant="outline" className="h-12 rounded-full px-6">
+              <a href={project.page}>
+                How it works <ArrowRight />
               </a>
             </Button>
           )}
