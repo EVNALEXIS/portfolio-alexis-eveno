@@ -1,4 +1,4 @@
-import { ArrowLeft, ExternalLink } from "lucide-react";
+import { ArrowLeft, ArrowRight, ExternalLink } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { SectionHeader } from "@/components/SectionHeader";
@@ -177,6 +177,20 @@ export function PhotographerWebsite() {
             <ExternalLink /> See an example
           </a>
         </Button>
+        <div className="flex flex-col gap-4 rounded-2xl bg-card p-6 ring-1 ring-foreground/10 sm:p-8">
+          <h2 className="text-2xl font-semibold">You're a photographer?</h2>
+          <p className="max-w-2xl leading-relaxed text-muted-foreground">
+            Sell your photos online with no platform commission and without
+            writing a line of code: a site that looks like you, with your
+            portfolio, your shop and your client galleries, all managed from
+            your own admin area.
+          </p>
+          <Button asChild variant="outline" className="h-12 w-fit rounded-full px-6">
+            <a href="/#contact">
+              Let's talk about your site <ArrowRight />
+            </a>
+          </Button>
+        </div>
       </section>
 
       <section id="idea" aria-labelledby="idea-title" className={sectionClass}>
@@ -230,6 +244,7 @@ export function PhotographerWebsite() {
           ))}
         </ul>
       </section>
+
     </>
   );
 }
