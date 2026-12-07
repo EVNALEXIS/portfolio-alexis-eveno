@@ -102,3 +102,6 @@ These apply to every Figma-driven change.
 4. Assets: if the Figma MCP server returns a localhost source for an image or SVG, use it directly and don't create placeholders. Don't add new icon packages; use `lucide-react` or the Figma asset.
 5. Content (experiences, projects) goes in `src/data/`, not hardcoded in JSX.
 6. Check the result against the screenshot in light **and** dark mode, then run `pnpm build && pnpm lint`.
+
+## Git
+- No `Co-Authored-By` trailer (or any AI attribution line) in commit messages or PR descriptions.
