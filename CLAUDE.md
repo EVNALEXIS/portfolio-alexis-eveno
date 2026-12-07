@@ -51,7 +51,7 @@ Never hardcode colors, fonts or radii — use the Tailwind utilities generated f
 - Always reuse `src/components/ui/*` before writing new markup:
   - `Button` — variants `default | outline | secondary | ghost | destructive | link`, sizes `default | xs | sm | lg | icon`. For links use `<Button asChild><a href=…/></Button>` (never a `<button>` that navigates).
   - `Badge` — tech/skill tags, `variant="outline"` inside cards.
-  - `Card` (+ `CardHeader/Title/Content/Footer`) — interactive cards get `rounded-2xl transition hover:ring-highlight motion-safe:hover:-translate-y-0.5`.
+  - `Card` (subcomponents removed as unused; re-add with `pnpm dlx shadcn@latest add card` if needed) — interactive cards get `rounded-2xl transition hover:ring-highlight motion-safe:hover:-translate-y-0.5`.
   - `Avatar` — profile photo with initials fallback.
 - Missing primitive → add it with `pnpm dlx shadcn@latest add <name>`, don't hand-write it. Files in `ui/` are generated; keep edits there minimal.
 - Every section starts with `<SectionHeader id="<section>-title" label=… title=… />`.

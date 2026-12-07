@@ -1,8 +1,8 @@
 import { ArrowRight, ArrowUpRight, ExternalLink } from "lucide-react";
-import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { SectionHeader } from "@/components/SectionHeader";
+import { StackBadges } from "@/components/StackBadges";
 import { projects, type Project } from "@/data/projects";
 
 function ProjectCard({ project }: { project: Project }) {
@@ -13,28 +13,22 @@ function ProjectCard({ project }: { project: Project }) {
         <p className="leading-relaxed text-muted-foreground">
           {project.description}
         </p>
-        <ul className="flex flex-wrap gap-2" aria-label="Tech stack">
-          {project.stack.map((tech) => (
-            <li key={tech}>
-              <Badge variant="outline">{tech}</Badge>
-            </li>
-          ))}
-        </ul>
+        <StackBadges stack={project.stack} />
       </div>
 
-      {(project.url || project.repo || project.page) && (
+      {(project.url || project.page || project.repo) && (
         <div className="flex flex-col gap-3 sm:flex-row md:flex-col">
-          {project.url && (
+          {project.page && (
             <Button asChild className="h-12 rounded-full px-6">
-              <a href={project.url} target="_blank" rel="noreferrer">
-                <ExternalLink /> {project.urlLabel ?? "Visit"}
+              <a href={project.page}>
+                How it works <ArrowRight />
               </a>
             </Button>
           )}
-          {project.page && (
+          {project.url && (
             <Button asChild variant="outline" className="h-12 rounded-full px-6">
-              <a href={project.page}>
-                How it works <ArrowRight />
+              <a href={project.url} target="_blank" rel="noreferrer">
+                <ExternalLink /> {project.urlLabel ?? "Visit"}
               </a>
             </Button>
           )}

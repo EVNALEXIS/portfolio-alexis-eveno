@@ -2,6 +2,7 @@ import { MapPin } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
 import { SectionHeader } from "@/components/SectionHeader";
+import { StackBadges } from "@/components/StackBadges";
 import { experiences } from "@/data/experience";
 
 export function Experience() {
@@ -49,13 +50,7 @@ export function Experience() {
                     <li key={bullet}>{bullet}</li>
                   ))}
                 </ul>
-                <ul className="flex flex-wrap gap-2" aria-label="Tech stack">
-                  {exp.stack.map((tech) => (
-                    <li key={tech}>
-                      <Badge variant="outline">{tech}</Badge>
-                    </li>
-                  ))}
-                </ul>
+                <StackBadges stack={exp.stack} />
               </div>
             </Card>
           </li>

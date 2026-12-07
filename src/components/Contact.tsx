@@ -3,7 +3,7 @@ import { ArrowUpRight, Check, Copy } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SectionHeader } from "@/components/SectionHeader";
 
-const EMAIL = "evenoalexis@gmail.com";
+export const EMAIL = "evenoalexis@gmail.com";
 
 const socials = [
   {

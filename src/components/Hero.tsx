@@ -1,4 +1,4 @@
-import { ArrowDown, Code, Globe, Mail, MapPin } from "lucide-react";
+import { ArrowRight, Code, Globe, Mail, MapPin } from "lucide-react";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
 
@@ -13,7 +13,7 @@ export function Hero() {
     <section
       id="hero"
       aria-labelledby="hero-title"
-      className="mx-auto flex max-w-5xl flex-col gap-10 px-6 pt-12 pb-8 animate-in fade-in slide-in-from-bottom-4 duration-700 motion-reduce:animate-none sm:pt-20 md:flex-row md:items-center md:justify-between md:gap-16"
+      className="mx-auto flex max-w-5xl flex-col gap-10 px-6 pt-12 pb-8 sm:pt-20 md:flex-row md:items-center md:justify-between md:gap-16"
     >
       <div className="flex flex-col gap-7">
         <p className="flex items-center gap-2.5 text-xs font-semibold tracking-widest text-muted-foreground uppercase">
@@ -57,14 +57,13 @@ export function Hero() {
             </a>
           </Button>
           <Button asChild variant="outline" className="h-12 rounded-full px-6">
-            <a href="#how-i-work">
-              See how I work <ArrowDown />
+            <a href="/projects/photographer-website/">
+              See a case study <ArrowRight />
             </a>
           </Button>
         </div>
       </div>
 
-      {/* Photo: drop it at public/photo.jpg (4:5 portrait) — initials show until then */}
       <Avatar className="order-first size-28 shrink-0 md:order-none md:h-100 md:w-80 md:rounded-[28px] md:after:rounded-[28px]">
         <AvatarImage
           src="/photo.jpg"

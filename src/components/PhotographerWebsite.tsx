@@ -1,7 +1,9 @@
 import { ArrowLeft, ArrowRight, ExternalLink } from "lucide-react";
-import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { EMAIL } from "@/components/Contact";
+import { NumberedSteps } from "@/components/NumberedSteps";
 import { SectionHeader } from "@/components/SectionHeader";
+import { StackBadges } from "@/components/StackBadges";
 
 const stack = ["Next.js", "Stripe", "Cloudflare R2", "Resend", "sharp", "shadcn/ui"];
 
@@ -165,13 +167,7 @@ export function PhotographerWebsite() {
           work and buy photos as high-resolution downloads. The photographer
           manages everything from an admin area and never has to open the code.
         </p>
-        <ul className="flex flex-wrap gap-2" aria-label="Tech stack">
-          {stack.map((tech) => (
-            <li key={tech}>
-              <Badge variant="outline">{tech}</Badge>
-            </li>
-          ))}
-        </ul>
+        <StackBadges stack={stack} />
         <Button asChild className="h-12 w-fit rounded-full px-6">
           <a href="https://lesevasionsdeve.fr" target="_blank" rel="noreferrer">
             <ExternalLink /> See an example
@@ -186,7 +182,7 @@ export function PhotographerWebsite() {
             from your own admin area.
           </p>
           <Button asChild variant="outline" className="h-12 w-fit rounded-full px-6">
-            <a href="/#contact">
+            <a href={`mailto:${EMAIL}?subject=${encodeURIComponent("Photographer website")}`}>
               Let's talk about your site <ArrowRight />
             </a>
           </Button>
@@ -212,23 +208,7 @@ export function PhotographerWebsite() {
 
       <section id="purchase" aria-labelledby="purchase-title" className={sectionClass}>
         <SectionHeader id="purchase-title" label="How it works" title="A purchase, step by step" />
-        <ol className="grid gap-6 sm:grid-cols-2 md:grid-cols-4">
-          {purchaseSteps.map(({ title, text }, i) => (
-            <li
-              key={title}
-              className="flex flex-col gap-4 rounded-2xl bg-card p-6 ring-1 ring-foreground/10"
-            >
-              <span
-                className="font-heading text-3xl font-semibold text-highlight"
-                aria-hidden="true"
-              >
-                {String(i + 1).padStart(2, "0")}
-              </span>
-              <h3 className="text-xl font-semibold">{title}</h3>
-              <p className="leading-relaxed text-muted-foreground">{text}</p>
-            </li>
-          ))}
-        </ol>
+        <NumberedSteps steps={purchaseSteps} />
       </section>
 
       <section id="technical" aria-labelledby="technical-title" className={sectionClass}>

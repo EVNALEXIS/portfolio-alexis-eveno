@@ -11,13 +11,6 @@ export type Project = {
 // Duplicate an entry to add a project. Order in this array = display order.
 export const projects: Project[] = [
   {
-    title: "This portfolio",
-    description:
-      "Planned and built solo: requirements, stack choice, development and CI/CD deployment.",
-    stack: ["React", "TypeScript", "Tailwind", "shadcn/ui", "Vite"],
-    repo: "https://github.com/EVNALEXIS/portfolio-alexis-eveno",
-  },
-  {
     title: "Photographer website",
     description:
       "A portfolio and online shop for photographers, who sell their photos as downloads and run the site themselves from an admin area.",
@@ -25,5 +18,12 @@ export const projects: Project[] = [
     url: "https://lesevasionsdeve.fr",
     urlLabel: "See an example",
     page: "/projects/photographer-website/",
+  },
+  {
+    title: "This portfolio",
+    description:
+      "Planned and built solo: requirements, stack choice, development and CI/CD deployment.",
+    stack: ["React", "TypeScript", "Tailwind", "shadcn/ui", "Vite"],
+    repo: "https://github.com/EVNALEXIS/portfolio-alexis-eveno",
   },
 ];
